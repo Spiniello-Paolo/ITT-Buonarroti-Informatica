@@ -1,0 +1,22 @@
+# IntelliJ IDEA
+.idea/
+
+# File di configurazione locale
+.gitmessage.txt
+.githooks/
+
+# File non di codice
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.fprg
+tempCodeRunnerFile.py
+.vscode/
+
+# Output di build
+out/
+bin/
+target/
+*.class
