@@ -1,0 +1,2 @@
+La media delle eta è: 28.0
+Il numero degli utenti è: 7

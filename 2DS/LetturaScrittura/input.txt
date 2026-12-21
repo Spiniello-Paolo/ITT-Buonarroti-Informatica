@@ -1,0 +1,7 @@
+Carlo: 20
+Maria: 14
+Francesco: 17
+Marco: 12
+Giulia: 67
+Matteo: 41
+Elena: 25
